@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>The Launch Kit — Preview & Start Here</title>
+<style>
+  :root{--bg:#0b0d12;--panel:#151925;--line:#242c40;--text:#eef1f8;--muted:#9aa3bd;--brand:#7c5cff;--brand2:#4de1c1}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;padding:40px 20px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:900px;margin:0 auto}
+  h1{font-size:34px;letter-spacing:-1px}
+  .lead{color:var(--muted);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:34px 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}
+  .card:hover{transform:translateY(-4px);border-color:var(--brand)}
+  .prev{height:130px}
+  .g1{background:linear-gradient(135deg,#635bff,#22d3ee)}
+  .g2{background:linear-gradient(135deg,#e4562f,#f0a03c)}
+  .g3{background:linear-gradient(135deg,#3ce8a0,#5b8cff)}
+  .g4{background:linear-gradient(135deg,#ff7a45,#7c5cff)}
+  .card .b{padding:16px}
+  .card h3{font-size:16px}
+  .card p{color:var(--muted);font-size:13.5px;margin:4px 0 12px}
+  .card a{display:inline-block;font-size:13.5px;font-weight:600;color:var(--brand2)}
+  .box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin-top:22px}
+  .box h2{font-size:20px;margin-bottom:10px}
+  ol{margin:0 0 0 18px;color:var(--muted)}ol li{margin:6px 0}
+  code{background:#0a0c11;border:1px solid var(--line);padding:2px 7px;border-radius:6px;font-size:13.5px;color:#c8cffd}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>The Launch Kit 🚀</h1>
+  <p class="lead">Four production-ready landing pages. Open any file in your browser — no setup, no build tools.</p>
+
+  <div class="grid">
+    <div class="card"><div class="prev g1"></div><div class="b"><h3>01 · SaaS</h3><p>Product landing with pricing.</p><a href="templates/01-saas.html" target="_blank">Open preview →</a></div></div>
+    <div class="card"><div class="prev g2"></div><div class="b"><h3>02 · Agency</h3><p>Editorial studio portfolio.</p><a href="templates/02-agency.html" target="_blank">Open preview →</a></div></div>
+    <div class="card"><div class="prev g3"></div><div class="b"><h3>03 · Mobile App</h3><p>App hero with phone mockup.</p><a href="templates/03-app.html" target="_blank">Open preview →</a></div></div>
+    <div class="card"><div class="prev g4"></div><div class="b"><h3>04 · Waitlist</h3><p>Coming-soon + countdown.</p><a href="templates/04-waitlist.html" target="_blank">Open preview →</a></div></div>
+  </div>
+
+  <div class="box">
+    <h2>How to customize (2 minutes)</h2>
+    <ol>
+      <li>Open any <code>.html</code> file in a code editor (VS Code is free).</li>
+      <li>Change the text between the tags to your own words.</li>
+      <li>Change colors: edit the values under <code>:root</code> at the top — e.g. <code>--brand:#7c5cff</code>.</li>
+      <li>Want it done for you? Paste the file into any AI and say: <em>“Rewrite this landing page for my business: [describe it].”</em></li>
+      <li>Deploy free: drag the file onto <code>app.netlify.com/drop</code> or <code>Cloudflare Pages</code>. Live in seconds.</li>
+    </ol>
+  </div>
+
+  <div class="box">
+    <h2>License</h2>
+    <p style="color:var(--muted)">You have a <b style="color:var(--text)">commercial license</b> — use these on unlimited personal or client projects. You may not resell or redistribute the templates themselves as a template pack. Full terms in <code>LICENSE.txt</code>.</p>
+  </div>
+
+  <p style="color:var(--muted);margin-top:24px;font-size:14px">Thank you for your purchase. Build something great. — Foundry</p>
+</div>
+</body>
+</html>

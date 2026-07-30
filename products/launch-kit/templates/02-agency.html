@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Studio Kern — We design brands that move</title>
+<style>
+  :root{--bg:#f7f5f0;--ink:#141210;--muted:#6b655c;--line:#e3ded3;--accent:#e4562f;--paper:#fffdf8;--r:16px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font:16px/1.65 "Georgia",ui-serif,serif;-webkit-font-smoothing:antialiased}
+  .sans{font-family:Inter,system-ui,-apple-system,sans-serif}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 26px}
+  header{position:sticky;top:0;background:rgba(247,245,240,.85);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .logo{font-size:22px;font-weight:800;letter-spacing:-.5px;font-family:Inter,sans-serif}
+  .nl{display:flex;gap:28px;font-family:Inter,sans-serif;font-size:14.5px;font-weight:500}
+  .nl a{color:var(--muted)}.nl a:hover{color:var(--ink)}
+  @media(max-width:700px){.nl{display:none}}
+  .btn{font-family:Inter,sans-serif;font-weight:600;font-size:14.5px;padding:11px 20px;border-radius:999px;border:1.5px solid var(--ink);display:inline-block;transition:.18s}
+  .btn.fill{background:var(--ink);color:var(--paper)}
+  .btn:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+  .hero{padding:80px 0 50px}
+  .hero .tag{font-family:Inter,sans-serif;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent)}
+  .hero h1{font-size:clamp(44px,8vw,88px);line-height:.98;letter-spacing:-2.5px;margin-top:18px;font-weight:400}
+  .hero h1 em{color:var(--accent);font-style:italic}
+  .hero .sub{max-width:520px;margin-top:26px;color:var(--muted);font-size:19px}
+  .hero .cta{margin-top:34px;display:flex;gap:14px;flex-wrap:wrap}
+  .marq{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:64px;overflow:hidden;white-space:nowrap;padding:18px 0}
+  .marq span{font-family:Inter,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.5px;margin:0 26px;color:var(--muted)}
+  .marq span b{color:var(--accent)}
+  section{padding:80px 0}
+  .work{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:44px}
+  .proj{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.2s}
+  .proj:hover{transform:translateY(-5px)}
+  .proj .cover{height:220px}
+  .p1{background:linear-gradient(135deg,#e4562f,#f0a03c)}
+  .p2{background:linear-gradient(135deg,#2f5be4,#22c3d3)}
+  .p3{background:linear-gradient(135deg,#141210,#4a463f)}
+  .p4{background:linear-gradient(135deg,#2f9e6b,#c8e43c)}
+  .proj .meta{padding:20px 22px}
+  .proj .meta .cat{font-family:Inter,sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .proj .meta h3{font-size:22px;margin-top:6px;letter-spacing:-.5px}
+  .sechead{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px}
+  .sechead h2{font-size:clamp(30px,5vw,52px);letter-spacing:-1.5px;font-weight:400}
+  .sechead p{font-family:Inter,sans-serif;color:var(--muted);max-width:320px}
+  .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;margin-top:44px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--line)}
+  .svc .item{background:var(--paper);padding:34px 26px}
+  .svc .item .num{font-family:Inter,sans-serif;color:var(--accent);font-weight:800;font-size:14px}
+  .svc .item h3{font-size:24px;margin:12px 0 10px;letter-spacing:-.5px}
+  .svc .item p{font-family:Inter,sans-serif;color:var(--muted);font-size:14.5px}
+  .cta-big{text-align:center;padding:90px 0}
+  .cta-big h2{font-size:clamp(36px,7vw,72px);letter-spacing:-2px;font-weight:400;line-height:1}
+  .cta-big h2 em{color:var(--accent);font-style:italic}
+  footer{border-top:1px solid var(--line);padding:40px 0;font-family:Inter,sans-serif;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <div class="logo">Kern.</div>
+  <div class="nl"><a href="#work">Work</a><a href="#services">Services</a><a href="#">About</a></div>
+  <a class="btn fill">Start a project</a>
+</nav></div></header>
+
+<main>
+  <div class="wrap">
+    <section class="hero">
+      <div class="tag">Design & Brand Studio</div>
+      <h1>We design<br/>brands that <em>move.</em></h1>
+      <p class="sub sans">Kern is a small studio making bold identities, sharp websites, and products people remember. No fluff — just work that performs.</p>
+      <div class="cta"><a class="btn fill">Start a project →</a><a class="btn">See our work</a></div>
+    </section>
+  </div>
+  <div class="marq"><span>Branding <b>◆</b> Web Design <b>◆</b> Motion <b>◆</b> Strategy <b>◆</b> Art Direction <b>◆</b> Branding <b>◆</b> Web Design <b>◆</b> Motion <b>◆</b> Strategy <b>◆</b></span></div>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sechead"><h2>Selected work</h2><p class="sans">A few recent projects we’re proud of.</p></div>
+      <div class="work">
+        <div class="proj"><div class="cover p1"></div><div class="meta"><div class="cat">Branding</div><h3>Solace Wellness</h3></div></div>
+        <div class="proj"><div class="cover p2"></div><div class="meta"><div class="cat">Web · Product</div><h3>Northwind Fintech</h3></div></div>
+        <div class="proj"><div class="cover p3"></div><div class="meta"><div class="cat">Identity</div><h3>Monochrome Coffee</h3></div></div>
+        <div class="proj"><div class="cover p4"></div><div class="meta"><div class="cat">Motion</div><h3>Verde Festival</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sechead"><h2>What we do</h2><p class="sans">End-to-end, or exactly the piece you need.</p></div>
+      <div class="svc">
+        <div class="item"><div class="num">01</div><h3>Brand Identity</h3><p>Logos, systems, and guidelines that make you unmistakable.</p></div>
+        <div class="item"><div class="num">02</div><h3>Web Design</h3><p>Fast, beautiful sites that turn visitors into customers.</p></div>
+        <div class="item"><div class="num">03</div><h3>Motion</h3><p>Animation and video that give your brand a heartbeat.</p></div>
+        <div class="item"><div class="num">04</div><h3>Strategy</h3><p>Positioning and messaging so the work actually lands.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="cta-big">
+      <h2>Got something<br/>worth <em>building?</em></h2>
+      <div class="cta" style="justify-content:center;margin-top:34px"><a class="btn fill" style="font-size:16px;padding:14px 28px">Let’s talk →</a></div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:16px">
+  <div class="logo" style="font-size:18px">Kern.</div>
+  <div>hello@studiokern.com · © <span id="y"></span></div>
+</div></footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

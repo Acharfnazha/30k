@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Foundry — Premium Launch Kits for People Who Ship</title>
+<meta name="description" content="Production-ready website kits you can deploy in minutes. Instant download. Pay with crypto." />
+<style>
+  :root{
+    --bg:#0a0b0f; --panel:#12141c; --panel2:#171a24; --line:#232838;
+    --text:#e9ecf5; --muted:#9aa3bd; --brand:#7c5cff; --brand2:#4de1c1;
+    --gold:#ffd166; --radius:16px; --maxw:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:radial-gradient(1200px 700px at 70% -10%, #1a1740 0%, transparent 55%),
+               radial-gradient(900px 600px at -10% 10%, #10233a 0%, transparent 50%), var(--bg);
+    color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  .btn{display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;
+    font-weight:650;border-radius:12px;padding:13px 20px;font-size:15px;transition:.18s transform,.18s box-shadow,.18s background}
+  .btn-primary{background:linear-gradient(135deg,var(--brand),#5a3cff);color:#fff;box-shadow:0 10px 30px -10px rgba(124,92,255,.7)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(124,92,255,.85)}
+  .btn-ghost{background:var(--panel2);color:var(--text);border:1px solid var(--line)}
+  .btn-ghost:hover{border-color:var(--brand)}
+  .pill{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:600;color:var(--brand2);
+    background:rgba(77,225,193,.08);border:1px solid rgba(77,225,193,.25);padding:6px 12px;border-radius:999px}
+
+  /* nav */
+  header{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);
+    background:rgba(10,11,15,.72);border-bottom:1px solid var(--line)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.3px;font-size:19px}
+  .logo .mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--brand2));
+    display:grid;place-items:center;font-size:15px;color:#0a0b0f;font-weight:900}
+  .navlinks{display:flex;gap:26px;align-items:center;font-size:14.5px;color:var(--muted)}
+  .navlinks a:hover{color:var(--text)}
+  @media(max-width:720px){.navlinks{display:none}}
+
+  /* hero */
+  .hero{padding:70px 0 40px;text-align:center}
+  .hero h1{font-size:clamp(34px,6vw,60px);line-height:1.05;letter-spacing:-1.5px;font-weight:850;
+    background:linear-gradient(180deg,#fff,#b9bed6);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);font-size:clamp(16px,2.4vw,20px);max-width:640px;margin:20px auto 0}
+  .cta-row{display:flex;gap:14px;justify-content:center;margin-top:32px;flex-wrap:wrap}
+  .trust{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:13.5px}
+  .trust span{display:flex;align-items:center;gap:7px}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--brand2)}
+
+  /* products */
+  section{padding:56px 0}
+  .sec-head{text-align:center;margin-bottom:38px}
+  .sec-head h2{font-size:clamp(26px,4vw,38px);letter-spacing:-.8px;font-weight:800}
+  .sec-head p{color:var(--muted);margin-top:10px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+  .card{background:linear-gradient(180deg,var(--panel),var(--panel2));border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.2s transform,.2s border-color}
+  .card:hover{transform:translateY(-4px);border-color:var(--brand)}
+  .thumb{height:180px;position:relative;overflow:hidden;background:#0d0f16;display:grid;place-items:center}
+  .thumb .tag{position:absolute;top:12px;left:12px;font-size:11.5px;font-weight:700;letter-spacing:.4px;
+    background:rgba(0,0,0,.55);border:1px solid var(--line);padding:5px 10px;border-radius:8px;text-transform:uppercase}
+  .thumb.k1{background:
+     linear-gradient(135deg,rgba(124,92,255,.35),transparent),
+     repeating-linear-gradient(45deg,#141726 0 12px,#171b2c 12px 24px)}
+  .thumb.k2{background:linear-gradient(135deg,rgba(77,225,193,.28),transparent),#101722}
+  .thumb.k3{background:linear-gradient(135deg,rgba(255,209,102,.22),transparent),#1a1710}
+  .thumb .art{font-size:44px;font-weight:900;letter-spacing:-1px;opacity:.9}
+  .card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+  .card-body h3{font-size:19px;letter-spacing:-.3px}
+  .card-body .desc{color:var(--muted);font-size:14.5px;flex:1}
+  .price-row{display:flex;align-items:baseline;gap:8px}
+  .price{font-size:26px;font-weight:800}
+  .price s{font-size:15px;color:var(--muted);font-weight:500}
+  .card .btn{width:100%;justify-content:center}
+  .soon{opacity:.6}
+  .feat{font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;gap:6px;margin-top:2px}
+  .feat li{list-style:none;display:flex;gap:8px;align-items:flex-start}
+  .feat li::before{content:"✓";color:var(--brand2);font-weight:800}
+
+  /* how it works */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .step .n{width:34px;height:34px;border-radius:10px;background:rgba(124,92,255,.15);color:var(--brand);
+    display:grid;place-items:center;font-weight:800;margin-bottom:14px}
+  .step h4{font-size:16px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14px}
+
+  /* faq */
+  details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:12px}
+  details summary{cursor:pointer;padding:16px 0;font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:22px;color:var(--muted)}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);padding:0 0 18px;font-size:14.5px}
+
+  footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:13.5px;text-align:center}
+  .badge-crypto{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;margin-top:14px}
+  .badge-crypto span{background:var(--panel2);border:1px solid var(--line);padding:6px 12px;border-radius:8px;font-size:12.5px;font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="#top"><span class="mark">F</span> Foundry</a>
+      <div class="navlinks">
+        <a href="#products">Products</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-ghost" style="padding:9px 16px" href="#products">Browse kits</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero">
+      <span class="pill">◆ Instant download · Pay with crypto</span>
+      <h1>Premium launch kits<br/>for people who ship.</h1>
+      <p>Production-ready website templates, coded clean and ready to deploy in minutes. Buy once, own forever. No subscriptions, no accounts, no fuss.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#products">Browse the kits →</a>
+        <a class="btn btn-ghost" href="#how">How it works</a>
+      </div>
+      <div class="trust">
+        <span><i class="dot"></i> Delivered instantly after payment</span>
+        <span><i class="dot"></i> USDT · BTC · ETH accepted</span>
+        <span><i class="dot"></i> One-time price</span>
+      </div>
+    </section>
+  </div>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Kits ready to ship</h2>
+        <p>Each kit is self-contained HTML/CSS — open, edit, deploy. No build tools required.</p>
+      </div>
+      <div class="grid">
+
+        <!-- REAL PRODUCT -->
+        <div class="card">
+          <div class="thumb k1"><span class="tag">Bestseller</span><span class="art">4×</span></div>
+          <div class="card-body">
+            <h3>The Launch Kit — 4 Landing Pages</h3>
+            <p class="desc">Four distinct, conversion-focused landing pages: SaaS, design agency, mobile app, and waitlist/coming-soon. Fully responsive, copy-ready.</p>
+            <ul class="feat">
+              <li>4 complete pages, self-contained HTML</li>
+              <li>Customize with any AI in minutes</li>
+              <li>Free commercial license</li>
+            </ul>
+            <div class="price-row"><span class="price">$15</span><s>$39</s></div>
+            <!-- Replace SELLIX_URL_KIT with your real Sellix product link (see docs/DEPLOY.md) -->
+            <a class="btn btn-primary" href="SELLIX_URL_KIT" target="_blank" rel="noopener">Buy with crypto →</a>
+          </div>
+        </div>
+
+        <!-- PLACEHOLDER PRODUCT 2 -->
+        <div class="card soon">
+          <div class="thumb k2"><span class="tag">Coming soon</span><span class="art">AI</span></div>
+          <div class="card-body">
+            <h3>The AI Prompt Vault</h3>
+            <p class="desc">A curated pack of battle-tested prompts for building websites, writing copy, and shipping products faster. Your next product — drop it in here.</p>
+            <ul class="feat"><li>Swap in your own product</li><li>Same instant-crypto checkout</li></ul>
+            <div class="price-row"><span class="price">Soon</span></div>
+            <a class="btn btn-ghost" href="#" onclick="return false">Notify me</a>
+          </div>
+        </div>
+
+        <!-- PLACEHOLDER PRODUCT 3 -->
+        <div class="card soon">
+          <div class="thumb k3"><span class="tag">Coming soon</span><span class="art">◑</span></div>
+          <div class="card-body">
+            <h3>Your Next Kit</h3>
+            <p class="desc">Add a new product every week. More products = more chances to sell. This grid grows as you grow.</p>
+            <ul class="feat"><li>Duplicate a card, change the link</li><li>Zero extra cost</li></ul>
+            <div class="price-row"><span class="price">—</span></div>
+            <a class="btn btn-ghost" href="#" onclick="return false">Planned</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" style="background:linear-gradient(180deg,transparent,rgba(124,92,255,.04),transparent)">
+    <div class="wrap">
+      <div class="sec-head"><h2>How it works</h2><p>From click to download in under two minutes.</p></div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h4>Pick a kit</h4><p>Choose the kit you want and hit “Buy with crypto.”</p></div>
+        <div class="step"><div class="n">2</div><h4>Pay in crypto</h4><p>Pay with USDT, BTC, or ETH. Takes seconds, works from anywhere.</p></div>
+        <div class="step"><div class="n">3</div><h4>Download instantly</h4><p>Your files unlock the moment payment confirms. No waiting, no email chains.</p></div>
+        <div class="step"><div class="n">4</div><h4>Ship it</h4><p>Open, customize, deploy. It’s yours forever.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap" style="max-width:760px">
+      <div class="sec-head"><h2>Questions</h2></div>
+      <details open><summary>Why crypto only?</summary><p>Crypto works everywhere, instantly, with no borders and no chargebacks. You get your product the moment payment confirms — no bank in the middle.</p></details>
+      <details><summary>Which coins can I pay with?</summary><p>USDT (the stablecoin — pegged to the dollar), plus Bitcoin, Ethereum, and others. Prices are shown in USD and converted at checkout.</p></details>
+      <details><summary>How do I receive the files?</summary><p>The instant your payment confirms, the download unlocks automatically on the checkout page. You also get a download link you can save.</p></details>
+      <details><summary>Can I use these for client work?</summary><p>Yes. Every kit includes a commercial license — use it for your own projects or for paying clients.</p></details>
+      <details><summary>Do I need an account?</summary><p>No account, no signup. Pay, download, done.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="justify-content:center;margin-bottom:10px"><span class="mark">F</span> Foundry</div>
+    <p>Premium launch kits · Instant delivery · Pay with crypto</p>
+    <div class="badge-crypto">
+      <span>USDT</span><span>Bitcoin</span><span>Ethereum</span><span>Instant download</span><span>Commercial license</span>
+    </div>
+    <p style="margin-top:18px;opacity:.6">© <span id="yr"></span> Foundry. Built to ship.</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
